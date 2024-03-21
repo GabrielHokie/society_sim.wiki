@@ -29,7 +29,10 @@ first we are going to look at how we would make a hunter gatherer sim
 
 
 Other Ideas: 
-Organizational entities can be created from the top or bottom likely with different attributes. 
+* Organizational entities can be created from the top or bottom likely with different attributes. 
+* Thinking about fractals and coming up with a fundamental set of rules that emulate all of human behavior complexity. 
+![image](https://github.com/GabrielHokie/society_sim/assets/25438114/1de6755c-7262-470f-8b09-ace49be85da4)
+
 
 
 
