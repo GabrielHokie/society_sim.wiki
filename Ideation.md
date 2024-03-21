@@ -6,13 +6,29 @@
 * Feedback loop where decisions cause different effects. 
 * The feedback should be present in the game as your playing and not give too much away to the user but there should eventually be a complete summary at the end of how things played out and why. 
 * Minimal UI at the beginning that slowly gets more complex over time as knowledge is discovered. 
-* The game should be able to progress without any input at all from the player. 
+* The game should be able to progress without any input at all from the player.
+* Having various "levels" of proficiencies of technology. 
 
 Start with pre agricultural structures at first
 
 **Background:** Think of humans as nodes on a 2 d map. 
 * Thinking about War as a function of many things but one of them being population size. Wars tend to happen more frequently when populations are higher. 
 * Exploring the idea of who we are is a product of where we are. 
+
+
+Take away: 
+first we are going to look at how we would make a hunter gatherer sim
+1. looking for food. 
+2. die after certain amount of time without food.
+1. Reproduction 
+3. Proximity based common needs allow for collaboration.
+4. Different Human types with different attributes. 
+
+
+
+Other Ideas: 
+Organizational entities can be created from the top or bottom likely with different attributes. 
+
 
 
 
