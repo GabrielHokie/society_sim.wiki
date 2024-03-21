@@ -23,6 +23,7 @@ first we are going to look at how we would make a hunter gatherer sim
 1. Reproduction 
 3. Proximity based common needs allow for collaboration.
     - We should consider individual needs as well and how much time someone would have to spend on other collaboration efforts. 
+    - Should also be proportional to the magnitude of the collaboration. 
 4. Different Human types with different attributes. 
 
 
